@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversion binaire/décimal/hexadécimal</title>
+    <link rel="stylesheet" href="bindechex.css">
+    <script src="bindechex.js"></script>
+</head>
+<body>
+    <div id="main">
+        <nav>
+            aller à:<br>
+            <a href="#b2d">binaire &rarr; décimal</a>
+            <a href="#d2b">décimal &rarr; binaire</a><br>
+            <a href="#b2h">binaire &rarr; hexadécimal</a>
+            <a href="#h2b">hexadécimal &rarr; binaire</a>
+        </nav>
+
+        <h1 id="b2d">binaire &rarr; décimal</h1>
+        <div>
+            Entrez un nombre binaire:<br>
+            <input type="text" pattern="[0-1]+" id="inp_b2d">
+            <button id="btn_b2d">convertir</button>
+        </div>
+        <div id="div_b2d_table"></div>
+        <div id="div_b2d_computation"></div>
+
+        <h1 id="d2b">décimal &rarr; binaire</h1>
+        <div>
+            Entrez un nombre décimal:<br>
+            <input type="number" id="inp_d2b">
+            <button id="btn_d2b">convertir</button>
+        </div>
+        <h2 class="d2b_h2">méthode 1</h2>
+        <div id="div_d2b_1_computation"></div>
+        <div id="div_d2b_1_table"></div>
+        <div id="div_d2b_1_resultat"></div>
+        <h2 class="d2b_h2">méthode 2</h2>
+        <div id="div_d2b_2_table"></div>
+        <div id="div_d2b_2_resultat"></div>
+
+        <h1 id="b2h">binaire &rarr; hexadécimal</h1>
+        <table class="table_binhex_conv">
+            <caption>table de conversion:</caption>
+            <tr>
+                <td>0000</td>
+                <td>0</td>
+                <td>0100</td>
+                <td>4</td>
+                <td>1000</td>
+                <td>8</td>
+                <td>1100</td>
+                <td>C</td>
+            </tr>
+            <tr>
+                <td>0001</td>
+                <td>1</td>
+                <td>0101</td>
+                <td>5</td>
+                <td>1001</td>
+                <td>9</td>
+                <td>1101</td>
+                <td>D</td>
+            </tr>
+            <tr>
+                <td>0010</td>
+                <td>2</td>
+                <td>0110</td>
+                <td>6</td>
+                <td>1010</td>
+                <td>A</td>
+                <td>1110</td>
+                <td>E</td>
+            </tr>
+            <tr>
+                <td>0011</td>
+                <td>3</td>
+                <td>0111</td>
+                <td>7</td>
+                <td>1011</td>
+                <td>B</td>
+                <td>1111</td>
+                <td>F</td>
+            </tr>
+        </table>
+        <div>
+            Entrez un nombre binaire:<br>
+            <input type="text" pattern="[0-1]+" id="inp_b2h">
+            <button id="btn_b2h">convertir</button>
+        </div>
+        <div id="div_b2h_table"></div>
+        <div id="div_b2h_resultat"></div>
+
+        <h1 id="h2b">hexadécimal &rarr; binaire</h1>
+        <table class="table_binhex_conv">
+            <caption>table de conversion:</caption>
+            <tr>
+                <td>0</td>
+                <td>0000</td>
+                <td>4</td>
+                <td>0100</td>
+                <td>8</td>
+                <td>1000</td>
+                <td>C</td>
+                <td>1100</td>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>0001</td>
+                <td>5</td>
+                <td>0101</td>
+                <td>9</td>
+                <td>1001</td>
+                <td>D</td>
+                <td>1101</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>0010</td>
+                <td>6</td>
+                <td>0110</td>
+                <td>A</td>
+                <td>1010</td>
+                <td>E</td>
+                <td>1110</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>0011</td>
+                <td>7</td>
+                <td>0111</td>
+                <td>B</td>
+                <td>1011</td>
+                <td>F</td>
+                <td>1111</td>
+            </tr>
+        </table>
+        <div>
+            Entrez un nombre hexadécimal:<br>
+            <input type="text" pattern="[0-9a-fA-F]+" id="inp_h2b">
+            <button id="btn_h2b">convertir</button>
+        </div>
+        <div id="div_h2b_table"></div>
+        <div id="div_h2b_resultat"></div>
+
+    </div>
+</body>
+</html>

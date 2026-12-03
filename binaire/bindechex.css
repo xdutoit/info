@@ -1,0 +1,109 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#main{
+    width: 600px;
+    margin: 0px auto 100px auto;
+}
+#main div{
+    margin: 50px 10px;
+    text-align: center;
+}
+nav a{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    background-color: #eef;
+    margin: 5px;
+    padding: 5px;
+}
+nav a:hover{
+    background-color: #99f;
+}
+#main>h1{
+    text-align: center;
+    background-color: #00f;
+    color: #fff;
+    margin-top: 50px;
+}
+#main>h2{
+    text-align: center;
+    color: #00f;
+    border-bottom: 1px solid #00f;
+}
+
+.table_bin{
+    border-collapse: collapse;
+    margin: 0px auto;
+}
+.table_bin td{
+    padding: 5px;
+    text-align: center;
+    border-left: 1px solid black;
+    border-right:1px solid black;
+}
+.table_bin tr:nth-child(2){
+    border-bottom: 1px solid black;
+}
+.table_bin td.td_1{
+    background-color: #cfc;
+}
+
+.table_decomp_r, .table_decomp_l{
+    margin: 0px auto;
+}
+.table_decomp_r td{
+    text-align: right;
+}
+.table_decomp_l td{
+    text-align: left;
+}
+
+.table_binhex_conv{
+    border-collapse: collapse;
+    margin: 0px auto;
+}
+.table_binhex_conv tr{
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+.table_binhex_conv tr:nth-child(even){
+    background-color: #eef;
+}
+.table_binhex_conv td{
+    padding: 5px;
+}
+.table_binhex_conv td:first-child{
+    border-left: 1px solid black;
+}
+.table_binhex_conv td:nth-child(even){
+    border-right: 1px solid black;
+}
+
+.table_binhex{
+    border-collapse: collapse;
+    margin: 0px auto;
+}
+.table_binhex td{
+    padding: 0px 5px;
+}
+
+.resultat{
+    border: 1px solid black;
+    border-radius: 3px;
+    padding: 2px;
+    font-weight: bold;
+}
+
+.d2b_h2{
+    display: none;
+}
+
+.zeroPadding{
+    color: #aaa;
+}
+
+input:invalid {
+    background-color: #fcc;
+    border: 3px solid #f33;
+}
